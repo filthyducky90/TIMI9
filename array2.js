@@ -43,8 +43,11 @@ employees.forEach(tempEmployee =>
 //1. Print only employee names.
 let output = document.getElementById("output");
 
+
+
 employees.forEach(tempEmployee => {
     const div = document.createElement("div");
+    div.className = tempEmployee.company;
     output.appendChild(div);
 
     const pname = document.createElement("p");
